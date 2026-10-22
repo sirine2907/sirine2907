@@ -1,13 +1,13 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:f8c8dc,100:e9d5ff&height=200&section=header&text=Hi,%20I'm%20Sirine%20%E2%99%A1&fontColor=d63384&fontSize=52&fontAlignY=38&desc=%E2%8B%86%EF%BD%A1%CB%9A%20Flutter%20dev%20%C2%B7%20AI%20training%20data%20%CB%9A%EF%BD%A1%E2%8B%86&descColor=9c4f7a&descSize=18&descAlignY=58&animation=fadeIn" alt="Hi, I'm Sirine" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:f8c8dc,100:e9d5ff&height=200&section=header&text=Hi,%20I'm%20Sirine%20%E2%99%A1&fontColor=d63384&fontSize=52&fontAlignY=38&desc=%E2%8B%86%EF%BD%A1%CB%9A%20Flutter%20dev%20%C2%B7%20AI%20agents%20%CB%9A%EF%BD%A1%E2%8B%86&descColor=9c4f7a&descSize=18&descAlignY=58&animation=fadeIn" alt="Hi, I'm Sirine" />
 
 <div align="center">
 
-**˚₊‧꒰ა Software Engineer: Mobile (Flutter/Dart) & AI Training Data ໒꒱ ‧₊˚**
+**˚₊‧꒰ა Flutter Developer building AI agents: RAG, tool calling, LLM apps ໒꒱ ‧₊˚**
 <br/>
 🎀 Sousse, Tunisia (UTC+1) · 🌸 Open to remote work
 
 <a href="https://github.com/sirine2907">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Software+Engineer+%C2%B7+Flutter+%26+Dart+%E2%99%A1;%E2%9C%BF+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%9C%BF;%E2%8B%86+AI+training+data+%26+model+evaluation+%E2%8B%86;%F0%9F%8C%B8+Open+to+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Flutter+Developer+in+production+%E2%99%A1;%E2%9C%BF+AI+agents+%C2%B7+RAG+%C2%B7+LangGraph+%E2%9C%BF;%E2%8B%86+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%8B%86;%F0%9F%8C%B8+Open+to+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
 </a>
 
 <a href="https://www.linkedin.com/in/sirine-ayadi-24212a1b2/"><img src="https://img.shields.io/badge/LinkedIn-e75480?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg==" alt="LinkedIn" /></a>
@@ -20,9 +20,11 @@
 
 ## ꒰ა 🎀 About me ໒꒱
 
-I'm an engineering graduate in Industrial Computing from **ENET'Com Sfax**. I build production mobile apps with **Flutter**, and I also work as a freelance **AI training-data contributor**: I evaluate and write code-focused training data. I read Dart, Python, JavaScript and TypeScript, I know why an edge case matters, and I explain the reasoning behind each label ♡
+I'm a **Flutter developer** shipping production apps with Clean Architecture, BLoC and GraphQL, and I'm moving into **AI agents**: RAG over real documents, tool-calling agents and LLM features inside real products. My AI evaluation work taught me how models fail, so I build agents that cite their sources and confirm before they act ♡
 
 > 🌷 **Now:** Flutter Developer at **Servini Solution**, building the SERVINI restaurant–client app with Clean Architecture, BLoC and GraphQL
+>
+> 🤖 **Building:** [MenuMind](https://github.com/sirine2907/MenuMind-), a LangGraph agent with hybrid-search RAG that answers from a restaurant's menu and documents and places orders
 >
 > 🦋 **Also:** AI data annotation and model evaluation on [Upwork](https://www.upwork.com/freelancers/~0111ac5d04d98184e6): code and text annotation, RLHF-style response ranking, code review
 >
@@ -30,7 +32,7 @@ I'm an engineering graduate in Industrial Computing from **ENET'Com Sfax**. I bu
 >
 > 💬 **Languages:** Arabic (native) · French (fluent) · English (professional)
 >
-> 💌 **Open to:** remote Flutter roles and AI training-data / code-evaluation work
+> 💌 **Open to:** AI agent / LLM integration projects and remote Flutter roles
 
 <p align="center">˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚</p>
 
@@ -50,6 +52,7 @@ I'm an engineering graduate in Industrial Computing from **ENET'Com Sfax**. I bu
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| 🎀 [**MenuMind**](https://github.com/sirine2907/MenuMind-) | AI restaurant assistant: a tool-using agent searches the menu, filters allergens, answers from house documents with citations and places orders after confirmation. Runs fully local with Ollama | LangGraph · Python · Typesense hybrid search (RAG) · Ollama / OpenAI · Laravel · React · Docker |
 | 🎀 **Casualty-detection drone** (academic, 2024) | An autonomous drone that finds injured people in emergency footage using real-time computer vision, with a companion app for the operator | YOLO · OpenCV · Python · Flutter |
 | 🎀 [**Day Flow**](https://github.com/sirine2907/day-flow) | A day-planner starter app with onboarding, persisted light/dark themes and a tabbed shell | Flutter · Dart · Material 3 |
 | 🎀 [**News App**](https://github.com/sirine2907/news_app) | Categorized news from reliable sources, fetched with Dio | Flutter · Dart |
@@ -97,12 +100,16 @@ Clean Architecture · BLoC · GetX · Provider · MVC
 ![MySQL](https://img.shields.io/badge/MySQL-ffe4ec?style=for-the-badge&logo=mysql&logoColor=e75480)
 ![SQLite](https://img.shields.io/badge/SQLite-ffe4ec?style=for-the-badge&logo=sqlite&logoColor=e75480)
 
-**✿ AI & computer vision ✿**
+**✿ AI & agents ✿**
 <br/>
+![LangGraph](https://img.shields.io/badge/LangGraph-f3e8ff?style=for-the-badge&logo=langchain&logoColor=a855f7)
+![Ollama](https://img.shields.io/badge/Ollama-f3e8ff?style=for-the-badge&logo=ollama&logoColor=a855f7)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-f3e8ff?style=for-the-badge&logo=openai&logoColor=a855f7)
+![Typesense](https://img.shields.io/badge/Typesense-f3e8ff?style=for-the-badge)
 ![YOLO](https://img.shields.io/badge/YOLO-f3e8ff?style=for-the-badge&logo=ultralytics&logoColor=a855f7)
 ![OpenCV](https://img.shields.io/badge/OpenCV-f3e8ff?style=for-the-badge&logo=opencv&logoColor=a855f7)
 <br/>
-Data annotation · RLHF-style response ranking · Code review & evaluation · Prompt/response writing · Guideline-driven QA
+RAG · Tool calling · Hybrid search · SSE streaming · Data annotation · RLHF-style response ranking · Code review & evaluation · Prompt/response writing · Guideline-driven QA
 
 **⋆ Tools ⋆**
 <br/>
@@ -124,18 +131,9 @@ Data annotation · RLHF-style response ranking · Code review & evaluation · Pr
 
 <p align="center">˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚</p>
 
-## ꒰ა 📊 GitHub stats ໒꒱
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sirine2907&show_icons=true&hide_border=true&border_radius=16&bg_color=fff0f6&title_color=d63384&text_color=7a4a63&icon_color=f06595" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirine2907&layout=compact&hide_border=true&border_radius=16&bg_color=fff0f6&title_color=d63384&text_color=7a4a63" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=sirine2907&hide_border=true&border_radius=16&background=FFF0F6&ring=F06595&fire=D63384&currStreakNum=D63384&sideNums=D63384&currStreakLabel=D63384&sideLabels=7A4A63&dates=9C6B84&stroke=F8BBD0" alt="GitHub streak" />
-</div>
-
 <div align="center">
   <br/>
-  <sub>♡ Thanks for stopping by! Open to remote Flutter roles and AI training-data work. Reach out on LinkedIn or by email 💌 ♡</sub>
+  <sub>♡ Thanks for stopping by! Open to AI agent projects and remote Flutter roles. Reach out on LinkedIn or by email 💌 ♡</sub>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e9d5ff,50:f8c8dc,100:ffd6e7&height=120&section=footer" alt="" />
