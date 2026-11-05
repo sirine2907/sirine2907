@@ -4,10 +4,10 @@
 
 **˚₊‧꒰ა Flutter Developer building AI agents: RAG, tool calling, LLM apps ໒꒱ ‧₊˚**
 <br/>
-🎀 Sousse, Tunisia (UTC+1) · 🌸 Open to remote work
+🎀 Sousse, Tunisia (UTC+1) · 🌸 Open to freelance projects and remote work
 
 <a href="https://github.com/sirine2907">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Flutter+Developer+in+production+%E2%99%A1;%E2%9C%BF+AI+agents+%C2%B7+RAG+%C2%B7+LangGraph+%E2%9C%BF;%E2%8B%86+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%8B%86;%F0%9F%8C%B8+Open+to+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Flutter+Developer+in+production+%E2%99%A1;%E2%9C%BF+AI+agents+%C2%B7+RAG+%C2%B7+LangGraph+%E2%9C%BF;%E2%8B%86+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%8B%86;%F0%9F%8C%B8+Open+to+freelance+%26+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
 </a>
 
 <a href="https://www.linkedin.com/in/sirine-ayadi-24212a1b2/"><img src="https://img.shields.io/badge/LinkedIn-e75480?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg==" alt="LinkedIn" /></a>
@@ -26,13 +26,15 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 >
 > 🤖 **Building:** [MenuMind](https://github.com/sirine2907/MenuMind-), a LangGraph agent with hybrid-search RAG that answers from a restaurant's menu and documents and places orders
 >
+> 🧁 **Just shipped:** [fridge-note](https://github.com/sirine2907/fridge-note), an offline-first shared shopping list with live Supabase sync. [Try the demo](https://sirine2907.github.io/fridge-note/), no sign-up
+>
 > 🦋 **Also:** AI data annotation and model evaluation on [Upwork](https://www.upwork.com/freelancers/~0111ac5d04d98184e6): code and text annotation, RLHF-style response ranking, code review
 >
 > 🔎 **How I work:** when guidelines are unclear or an edge case comes up, I flag it to the client instead of guessing
 >
 > 💬 **Languages:** Arabic (native) · French (fluent) · English (professional)
 >
-> 💌 **Open to:** AI agent / LLM integration projects and remote Flutter roles
+> 💌 **Open to:** freelance Flutter and Next.js projects, AI agent / LLM integration, and remote Flutter roles
 
 <p align="center">˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚</p>
 
@@ -50,18 +52,117 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 
 ## ꒰ა ✨ Featured projects ໒꒱
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| 🎀 [**MenuMind**](https://github.com/sirine2907/MenuMind-) | AI restaurant assistant: a tool-using agent searches the menu, filters allergens, answers from house documents with citations and places orders after confirmation. Runs fully local with Ollama | LangGraph · Python · Typesense hybrid search (RAG) · Ollama / OpenAI · Laravel · React · Docker |
-| 🎀 **Casualty-detection drone** (academic, 2024) | An autonomous drone that finds injured people in emergency footage using real-time computer vision, with a companion app for the operator | YOLO · OpenCV · Python · Flutter |
-| 🎀 [**Day Flow**](https://github.com/sirine2907/day-flow) | A day-planner starter app with onboarding, persisted light/dark themes and a tabbed shell | Flutter · Dart · Material 3 |
-| 🎀 [**News App**](https://github.com/sirine2907/news_app) | Categorized news from reliable sources, fetched with Dio | Flutter · Dart |
-| 🎀 [**Language Learning App**](https://github.com/sirine2907/language_learning_app) | Learn Japanese numbers, family words and phrases with audio and images | Flutter · Dart |
-| 🎀 [**Ember Chat**](https://github.com/sirine2907/ember-chat) | A chatbot web app that streams AI replies rendered as Markdown | Next.js · TypeScript · Tailwind CSS |
-| 🎀 [**TradeFlux**](https://github.com/sirine2907/tradeflux-template) | A responsive crypto trading landing page with glassmorphism cards and a pricing toggle | React · Vite · TypeScript · Tailwind CSS |
-| 🎀 [**SIGNAL®**](https://github.com/sirine2907/marketing-agency) | A dark brutalist landing page for a fictional marketing studio | Next.js · React |
+**♡ Mobile apps ♡**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/sirine2907/fridge-note"><img src="https://raw.githubusercontent.com/sirine2907/fridge-note/main/docs/demo.gif" width="170" alt="fridge-note demo: items tick off live while Anis shops" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/sirine2907/Whetstone"><img src="https://raw.githubusercontent.com/sirine2907/Whetstone/main/docs/demo.gif" width="170" alt="Whetstone demo" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/sirine2907/app-block"><img src="https://raw.githubusercontent.com/sirine2907/app-block/main/docs/screenshots/04_home.png" width="170" alt="For Anis home screen" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/sirine2907/RateFlow"><img src="https://raw.githubusercontent.com/sirine2907/RateFlow/main/docs/screenshots/01_convert.png" width="170" alt="RateFlow converter" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/fridge-note">fridge-note</a></b><br/>
+      <sub>Shared shopping list that syncs live and works offline: an outbox, per-field conflict resolution and invite links.<br/><a href="https://sirine2907.github.io/fridge-note/"><b>▶ Live demo</b></a><br/><i>Flutter · BLoC · drift · Supabase</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/Whetstone">Whetstone</a></b><br/>
+      <sub>Turns a rough idea into a sharp prompt, with streaming rewrites and a live prompt-quality meter.<br/><i>Flutter · Provider · Claude API</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/app-block">For Anis</a></b><br/>
+      <sub>Android focus app that blocks distracting apps until the study session is over.<br/><i>Flutter · BLoC · native Kotlin</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/RateFlow">RateFlow</a></b><br/>
+      <sub>Fiat and crypto converter with live rates, history charts and favourites.<br/><i>Flutter · Provider · REST APIs</i></sub>
+    </td>
+  </tr>
+</table>
+
+**✿ AI, web & desktop ✿**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/sirine2907/MenuMind-"><img src="https://raw.githubusercontent.com/sirine2907/MenuMind-/main/docs/screenshots/02-chat.png" width="380" alt="MenuMind chat" /></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/sirine2907/vitalwatch"><img src="https://raw.githubusercontent.com/sirine2907/vitalwatch/main/docs/screenshots/home.png" width="380" alt="VitalWatch home" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/MenuMind-">MenuMind</a></b><br/>
+      <sub>AI restaurant assistant: a tool-using agent searches the menu, filters allergens, answers from house documents with citations and places orders after confirmation. Runs fully local with Ollama.<br/><i>LangGraph · Python · Typesense hybrid search (RAG) · Laravel · React · Docker</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/vitalwatch">VitalWatch</a></b><br/>
+      <sub>Website performance monitor on PageSpeed Insights: scheduled tests, full history, alerts on real drops and fixes suggested for your site's stack.<br/><i>Next.js 15 · TypeScript · Drizzle + PostgreSQL · QStash · Gemini API</i></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/sirine2907/spotify-wrapped"><img src="https://raw.githubusercontent.com/sirine2907/spotify-wrapped/main/docs/screenshots/landing.png" width="380" alt="Replay landing page" /></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/sirine2907/CodeSnap"><img src="https://raw.githubusercontent.com/sirine2907/CodeSnap/main/docs/screenshots/01_editor_dark.png" width="380" alt="CodeSnap editor" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/spotify-wrapped">Replay</a></b><br/>
+      <sub>Your Spotify top artists, tracks, genres and listening habits, with a shareable story card.<br/><i>Next.js · TypeScript · Tailwind · Recharts · Spotify Web API</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/CodeSnap">CodeSnap</a></b><br/>
+      <sub>Turns code snippets into shareable images with syntax highlighting, themes and a snippet library.<br/><i>Flutter · BLoC · Clean Architecture · Windows & Android</i></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">⋆｡‧˚ʚ♡ɞ˚‧｡⋆ ⋆｡‧˚ʚ♡ɞ˚‧｡⋆ ⋆｡‧˚ʚ♡ɞ˚‧｡⋆</p>
+
+## ꒰ა 🌷 Open source ໒꒱
+
+| Project | What I contributed |
+| --- | --- |
+| 🌸 [**Open Food Facts** · smooth-app](https://github.com/openfoodfacts/smooth-app) | Merged: a separate on-device privacy message in the food onboarding, with a lock icon |
+| 🌸 [**Evensies**](https://github.com/devyourown/evensies) (expense splitting) | 4 merged PRs: right-to-left safe insets in the expense forms, local currency symbols for six currencies, and tests for the currency data and name-length helpers |
 
 <p align="center">˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚</p>
+
+## ꒰ა 🧁 More projects ໒꒱
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| 🎀 [**EcoBalance**](https://github.com/sirine2907/EcoBalance) | Ecosystem game where rabbits and foxes evolve while you keep both species alive | Flutter · BLoC |
+| 🎀 [**Tiny Wins**](https://github.com/sirine2907/tiny-wins) | Habit tracker with streaks, stats and on-device storage | Flutter |
+| 🎀 [**Shift Planner**](https://github.com/sirine2907/shift_planner) | Drag-and-drop staff shift planner with a day timeline and overlap warnings | Flutter |
+| 🎀 [**Day Flow**](https://github.com/sirine2907/day-flow) | Day-planner starter app with onboarding, persisted light/dark themes and a tabbed shell | Flutter · Material 3 |
+| 🎀 [**Mobile Meeting Platform**](https://github.com/sirine2907/Mobile-Meeting-Platform) | Front-end demo of an app I built for a client as a freelance project | HTML · CSS · JavaScript |
+| 🎀 [**DriveNow**](https://github.com/sirine2907/vehicle-booking-system) | Car rental website with bookings and an admin panel | PHP · MySQL |
+| 🎀 [**Ember Chat**](https://github.com/sirine2907/ember-chat) | Chatbot web app that streams AI replies rendered as Markdown | Next.js · TypeScript · Tailwind CSS |
+| 🎀 [**SIGNAL®**](https://github.com/sirine2907/marketing-agency) | Dark brutalist landing page for a fictional marketing studio | Next.js · React |
+| 🎀 [**Lumen Shift**](https://github.com/sirine2907/lumen-shift) | Landing page with a diamond-shaped theme transition between Dawn and Dusk | Next.js · TypeScript |
+| 🎀 [**TradeFlux**](https://github.com/sirine2907/tradeflux-template) | Responsive crypto trading landing page with glassmorphism cards and a pricing toggle | React · Vite · TypeScript · Tailwind CSS |
+| 🎀 [**Paper Night Toggle**](https://github.com/sirine2907/paper-night-toggle) | Animated light/dark toggle with a circular reveal | TypeScript · View Transitions API |
+| 🎀 [**Redirect page template**](https://github.com/sirine2907/redirect-page-template-girly) · [live](https://sirine2907.github.io/redirect-page-template-girly/) | Pastel redirect page with a countdown and dark mode, in one HTML file | HTML · CSS · JavaScript |
+| 🎀 [**My first Deno API**](https://github.com/sirine2907/my-first-deno-api) | Small backend API with API-key authentication | Deno · TypeScript |
+| 🎀 **Casualty-detection drone** (academic, 2024) | An autonomous drone that finds injured people in emergency footage using real-time computer vision, with a companion app for the operator | YOLO · OpenCV · Python · Flutter |
+
+<sub>Earlier Flutter projects: [News App](https://github.com/sirine2907/news_app) · [Language Learning App](https://github.com/sirine2907/language_learning_app) · [BookSphere](https://github.com/sirine2907/booksphere) · [Points Counter](https://github.com/sirine2907/points_counter)</sub>
+
+<p align="center">⋆｡‧˚ʚ♡ɞ˚‧｡⋆ ⋆｡‧˚ʚ♡ɞ˚‧｡⋆ ⋆｡‧˚ʚ♡ɞ˚‧｡⋆</p>
 
 ## ꒰ა 🧸 Tech stack ໒꒱
 
@@ -88,7 +189,7 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 
 **⋆ Architecture & state ⋆**
 <br/>
-Clean Architecture · BLoC · GetX · Provider · MVC
+Clean Architecture · BLoC · GetX · Provider · MVC · get_it · go_router · offline-first sync (drift + outbox)
 
 **♡ Data & APIs ♡**
 <br/>
@@ -96,6 +197,7 @@ Clean Architecture · BLoC · GetX · Provider · MVC
 ![REST](https://img.shields.io/badge/REST_APIs-ffe4ec?style=for-the-badge)
 ![WebSocket](https://img.shields.io/badge/WebSocket-ffe4ec?style=for-the-badge)
 ![Firebase](https://img.shields.io/badge/Firebase-ffe4ec?style=for-the-badge&logo=firebase&logoColor=e75480)
+![Supabase](https://img.shields.io/badge/Supabase-ffe4ec?style=for-the-badge&logo=supabase&logoColor=e75480)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ffe4ec?style=for-the-badge&logo=postgresql&logoColor=e75480)
 ![MySQL](https://img.shields.io/badge/MySQL-ffe4ec?style=for-the-badge&logo=mysql&logoColor=e75480)
 ![SQLite](https://img.shields.io/badge/SQLite-ffe4ec?style=for-the-badge&logo=sqlite&logoColor=e75480)
@@ -133,7 +235,7 @@ RAG · Tool calling · Hybrid search · SSE streaming · Data annotation · RLHF
 
 <div align="center">
   <br/>
-  <sub>♡ Thanks for stopping by! Open to AI agent projects and remote Flutter roles. Reach out on LinkedIn or by email 💌 ♡</sub>
+  <sub>♡ Thanks for stopping by! Open to freelance projects, AI agent work and remote Flutter roles. Reach out on LinkedIn, Upwork or by email 💌 ♡</sub>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e9d5ff,50:f8c8dc,100:ffd6e7&height=120&section=footer" alt="" />
