@@ -7,9 +7,10 @@
 🎀 Sousse, Tunisia (UTC+1) · 🌸 Open to freelance projects and remote work
 
 <a href="https://github.com/sirine2907">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Flutter+Developer+in+production+%E2%99%A1;%E2%9C%BF+AI+agents+%C2%B7+RAG+%C2%B7+LangGraph+%E2%9C%BF;%E2%8B%86+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%8B%86;%F0%9F%8C%B8+Open+to+freelance+%26+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=F06595&center=true&vCenter=true&width=600&lines=%E2%99%A1+Flutter+Developer+in+production+%E2%99%A1;%E2%9C%BF+AI+agents+%C2%B7+RAG+%C2%B7+LangGraph+%E2%9C%BF;%E2%8B%86+Clean+Architecture+%2B+BLoC+%2B+GraphQL+%E2%8B%86;%F0%9F%9B%8D+WooCommerce+shops+for+Tunisia+%F0%9F%9B%8D;%F0%9F%8C%B8+Open+to+freelance+%26+remote+work+%F0%9F%8C%B8" alt="Typing intro" />
 </a>
 
+<a href="https://sirine2907.github.io"><img src="https://img.shields.io/badge/Portfolio-d63384?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sirine-ayadi-24212a1b2/"><img src="https://img.shields.io/badge/LinkedIn-e75480?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg==" alt="LinkedIn" /></a>
 <a href="mailto:sirineayadi2907@gmail.com"><img src="https://img.shields.io/badge/Email-f06292?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.upwork.com/freelancers/~0111ac5d04d98184e6"><img src="https://img.shields.io/badge/Upwork-ba68c8?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
@@ -26,7 +27,9 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 >
 > 🤖 **Building:** [MenuMind](https://github.com/sirine2907/MenuMind-), a LangGraph agent with hybrid-search RAG that answers from a restaurant's menu and documents and places orders
 >
-> 🧁 **Just shipped:** [fridge-note](https://github.com/sirine2907/fridge-note), an offline-first shared shopping list with live Supabase sync. [Try the demo](https://sirine2907.github.io/fridge-note/), no sign-up
+> 🧁 **Just shipped:** an [audit of a slow WooCommerce shop](https://sirine2907.github.io/ecommerce-audit-case-study/): 36 findings, 8 fixes, home page 18.8 MB → 1.9 MB and checkout 27 fields → 9, every result measured before and after
+>
+> 🌱 **Learning:** NestJS and token auth (rotating refresh tokens, Google/Apple sign-in) by building [latchkey](https://github.com/sirine2907/latchkey) with a Flutter client
 >
 > 🦋 **Also:** AI data annotation and model evaluation on [Upwork](https://www.upwork.com/freelancers/~0111ac5d04d98184e6): code and text annotation, RLHF-style response ranking, code review
 >
@@ -34,7 +37,7 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 >
 > 💬 **Languages:** Arabic (native) · French (fluent) · English (professional)
 >
-> 💌 **Open to:** freelance Flutter and Next.js projects, AI agent / LLM integration, and remote Flutter roles
+> 💌 **Open to:** freelance Flutter and Next.js projects, WooCommerce shops, AI agent / LLM integration, and remote Flutter roles
 
 <p align="center">˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚ ✿ ˚ ༘ ೀ⋆｡˚</p>
 
@@ -66,7 +69,7 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
       <a href="https://github.com/sirine2907/app-block"><img src="https://raw.githubusercontent.com/sirine2907/app-block/main/docs/screenshots/04_home.png" width="170" alt="For Anis home screen" /></a>
     </td>
     <td align="center" valign="top" width="25%">
-      <a href="https://github.com/sirine2907/RateFlow"><img src="https://raw.githubusercontent.com/sirine2907/RateFlow/main/docs/screenshots/01_convert.png" width="170" alt="RateFlow converter" /></a>
+      <a href="https://github.com/sirine2907/mizania"><img src="https://raw.githubusercontent.com/sirine2907/mizania/main/docs/screenshots/home.png" width="170" alt="Mizania home screen" /></a>
     </td>
   </tr>
   <tr>
@@ -83,8 +86,38 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
       <sub>Android focus app that blocks distracting apps until the study session is over.<br/><i>Flutter · BLoC · native Kotlin</i></sub>
     </td>
     <td valign="top">
-      <b>🎀 <a href="https://github.com/sirine2907/RateFlow">RateFlow</a></b><br/>
-      <sub>Fiat and crypto converter with live rates, history charts and favourites.<br/><i>Flutter · Provider · REST APIs</i></sub>
+      <b>🎀 <a href="https://github.com/sirine2907/mizania">Mizania</a></b><br/>
+      <sub>Budget app for Tunisia where the month runs payday to payday: daily budget, seasonal budgets, savings goals and debts. Designed in Figma first.<br/><i>Flutter · BLoC · Clean Architecture · drift</i></sub>
+    </td>
+  </tr>
+</table>
+
+**🛍️ E-commerce for Tunisia 🛍️**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/sirine2907/woocommerce-local-shop"><img src="https://raw.githubusercontent.com/sirine2907/woocommerce-local-shop/main/docs/screenshots/shop.png" width="250" alt="Sahelia shop page" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://sirine2907.github.io/ecommerce-audit-case-study/"><img src="https://raw.githubusercontent.com/sirine2907/ecommerce-audit-case-study/main/case-study/img/home-after.jpg" width="250" alt="Fakhar shop home page after the fixes" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/sirine2907/pick-me-vintage"><img src="https://raw.githubusercontent.com/sirine2907/pick-me-vintage/main/docs/screenshots/home.png" width="250" alt="Pick Me Vintage home page" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/woocommerce-local-shop">Sahelia</a></b><br/>
+      <sub>Skincare shop in French and Arabic (RTL): prices in dinars, cash on delivery, delivery price per governorate and a phone-first checkout. Custom child theme and plugin, tested in CI.<br/><i>WordPress · WooCommerce · PHP · SCSS · Polylang · PHPUnit</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/ecommerce-audit-case-study">WooCommerce audit</a></b><br/>
+      <sub>Audit of a slow shop: 36 findings, 8 fixes, home page 18.8 MB → 1.9 MB, checkout 27 fields → 9, 0 axe errors.<br/><a href="https://sirine2907.github.io/ecommerce-audit-case-study/"><b>▶ Read the case study</b></a><br/><i>WooCommerce · Lighthouse · axe · Playwright</i></sub>
+    </td>
+    <td valign="top">
+      <b>🎀 <a href="https://github.com/sirine2907/pick-me-vintage">Pick Me Vintage</a></b><br/>
+      <sub>Vintage shop for one-of-a-kind pieces: 15-minute holds in the bag so nothing sells twice, drops, order tracking and an admin dashboard.<br/><i>Next.js · TypeScript · Prisma + PostgreSQL · Tailwind</i></sub>
     </td>
   </tr>
 </table>
@@ -146,6 +179,8 @@ I'm a **Flutter developer** shipping production apps with Clean Architecture, BL
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 🎀 [**EcoBalance**](https://github.com/sirine2907/EcoBalance) | Ecosystem game where rabbits and foxes evolve while you keep both species alive | Flutter · BLoC |
+| 🎀 [**RateFlow**](https://github.com/sirine2907/RateFlow) | Fiat and crypto converter with live rates, history charts and favourites | Flutter · Provider · REST APIs |
+| 🎀 [**latchkey**](https://github.com/sirine2907/latchkey) · *in progress* | Auth server with email verification, rotating refresh tokens and Google/Apple sign-in, plus a Flutter client | NestJS · TypeScript · PostgreSQL · Flutter |
 | 🎀 [**Tiny Wins**](https://github.com/sirine2907/tiny-wins) | Habit tracker with streaks, stats and on-device storage | Flutter |
 | 🎀 [**Shift Planner**](https://github.com/sirine2907/shift_planner) | Drag-and-drop staff shift planner with a day timeline and overlap warnings | Flutter |
 | 🎀 [**Day Flow**](https://github.com/sirine2907/day-flow) | Day-planner starter app with onboarding, persisted light/dark themes and a tabbed shell | Flutter · Material 3 |
@@ -202,6 +237,16 @@ Clean Architecture · BLoC · GetX · Provider · MVC · get_it · go_router · 
 ![MySQL](https://img.shields.io/badge/MySQL-ffe4ec?style=for-the-badge&logo=mysql&logoColor=e75480)
 ![SQLite](https://img.shields.io/badge/SQLite-ffe4ec?style=for-the-badge&logo=sqlite&logoColor=e75480)
 
+**🛍️ Backend & e-commerce 🛍️**
+<br/>
+![Laravel](https://img.shields.io/badge/Laravel-fce7f3?style=for-the-badge&logo=laravel&logoColor=db2777)
+![WordPress](https://img.shields.io/badge/WordPress-fce7f3?style=for-the-badge&logo=wordpress&logoColor=db2777)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-fce7f3?style=for-the-badge&logo=woocommerce&logoColor=db2777)
+![Prisma](https://img.shields.io/badge/Prisma-fce7f3?style=for-the-badge&logo=prisma&logoColor=db2777)
+![Node.js](https://img.shields.io/badge/Node.js-fce7f3?style=for-the-badge&logo=nodedotjs&logoColor=db2777)
+<br/>
+Cash on delivery · bilingual FR/AR (RTL) sites · performance, SEO and accessibility audits
+
 **✿ AI & agents ✿**
 <br/>
 ![LangGraph](https://img.shields.io/badge/LangGraph-f3e8ff?style=for-the-badge&logo=langchain&logoColor=a855f7)
@@ -221,6 +266,9 @@ RAG · Tool calling · Hybrid search · SSE streaming · Data annotation · RLHF
 ![Postman](https://img.shields.io/badge/Postman-ffd6e7?style=for-the-badge&logo=postman&logoColor=d63384)
 ![Docker](https://img.shields.io/badge/Docker-ffd6e7?style=for-the-badge&logo=docker&logoColor=d63384)
 ![Figma](https://img.shields.io/badge/Figma-ffd6e7?style=for-the-badge&logo=figma&logoColor=d63384)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-ffd6e7?style=for-the-badge&logo=githubactions&logoColor=d63384)
+![Playwright](https://img.shields.io/badge/Playwright-ffd6e7?style=for-the-badge&logoColor=d63384)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-ffd6e7?style=for-the-badge&logo=lighthouse&logoColor=d63384)
 
 </div>
 
@@ -235,7 +283,7 @@ RAG · Tool calling · Hybrid search · SSE streaming · Data annotation · RLHF
 
 <div align="center">
   <br/>
-  <sub>♡ Thanks for stopping by! Open to freelance projects, AI agent work and remote Flutter roles. Reach out on LinkedIn, Upwork or by email 💌 ♡</sub>
+  <sub>♡ Thanks for stopping by! Open to freelance projects, WooCommerce shops, AI agent work and remote Flutter roles. Reach out on LinkedIn, Upwork or by email 💌 ♡</sub>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e9d5ff,50:f8c8dc,100:ffd6e7&height=120&section=footer" alt="" />
